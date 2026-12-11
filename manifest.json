@@ -1,0 +1,36 @@
+{
+  "id": "/oopstube/",
+  "name": "웁스튜브 · 아이들 안전 영상",
+  "short_name": "웁스튜브",
+  "description": "윤진·형원이를 위한 아이들 안전 유튜브 — 개그 영어·넘버블럭스 수학·중학수학·영어 원서 낭독·ORT 그림책을 유튜브 앱으로 새어 나가지 않고 보고, 넷플릭스 키즈·디즈니+ 키즈는 엄마 PIN 허락 후에만 열려요.",
+  "start_url": "/oopstube/",
+  "scope": "/oopstube/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF0000",
+  "lang": "ko",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./assets/oopstube/oopstube-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/oopstube/oopstube-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/oopstube/oopstube-icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
