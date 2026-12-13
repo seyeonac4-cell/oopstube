@@ -7,7 +7,6 @@
 <style>
  body{font:12px/1.45 ui-monospace,Menlo,monospace;margin:0;padding:6px;background:#fff}
  #out{white-space:pre-wrap}
- iframe{width:240px;height:135px;border:0;display:block}
  #host{height:0;overflow:hidden}
 </style>
 </head>
@@ -17,10 +16,10 @@
 <script src="https://www.youtube.com/iframe_api"></script>
 <script>
 var IDS = (new URLSearchParams(location.search).get('ids') || '').split(',').map(function(s){return s.trim();}).filter(Boolean);
-var rows = [], out = document.getElementById('out');
-var player = null, stateNow = -1, errNow = null, titleNow = '';
-function paint(){ out.textContent = rows.join('\n'); }
-function done(){ out.textContent = rows.join('\n') + '\nDONE'; document.title = 'DONE'; }
+var fails = [], n = 0, out = document.getElementById('out');
+var player = null, stateNow = -1, errNow = null;
+function paint(){ out.textContent = 'progress ' + n + '/' + IDS.length + (fails.length ? ('\nFAIL ' + fails.join('\nFAIL ')) : '\nno fails yet'); }
+function done(){ out.textContent = IDS.length + ' checked\n' + (fails.length ? ('FAIL:\n' + fails.join('\n')) : 'ALL PLAY') + '\nDONE'; document.title = 'DONE'; }
 function onYouTubeIframeAPIReady(){
   player = new YT.Player('host', {
     width: 240, height: 135, videoId: '',
@@ -35,18 +34,17 @@ function onYouTubeIframeAPIReady(){
 function next(i){
   if(i >= IDS.length){ done(); return; }
   var id = IDS[i];
-  errNow = null; stateNow = -1; titleNow = '';
-  try{ player.mute(); player.loadVideoById(id); }catch(e){ rows.push(id + ' | LOADERR'); paint(); setTimeout(function(){ next(i+1); }, 300); return; }
+  errNow = null; stateNow = -1;
+  try{ player.mute(); player.loadVideoById(id); }catch(e){ fails.push(id + ' LOADERR'); n++; paint(); setTimeout(function(){ next(i+1); }, 300); return; }
   var waited = 0;
   var t = setInterval(function(){
     waited += 500;
-    try{ var d = player.getVideoData ? player.getVideoData() : null; if(d && d.title) titleNow = d.title; }catch(e){}
     var hit = (errNow !== null) || stateNow === 1;
     if(!hit && waited < 15000) return;
     clearInterval(t);
-    var verdict = (errNow !== null) ? ('ERR' + errNow) : (stateNow === 1 ? 'PLAY' : 'ST' + stateNow + '/TO');
-    rows.push(id + ' | ' + verdict + ' | ' + (titleNow || '').slice(0,60));
-    paint();
+    if(errNow !== null) fails.push(id + ' ERR' + errNow);
+    else if(stateNow !== 1) fails.push(id + ' ST' + stateNow + '/TO');
+    n++; paint();
     setTimeout(function(){ next(i+1); }, 400);
   }, 500);
 }
