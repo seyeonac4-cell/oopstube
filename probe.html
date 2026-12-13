@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>probe</title>
 <style>
- body{font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:8px;background:#fff}
+ body{font:12px/1.45 ui-monospace,Menlo,monospace;margin:0;padding:6px;background:#fff}
  #out{white-space:pre-wrap}
- iframe{width:320px;height:180px;border:0;position:fixed;left:-9999px;top:0}
+ iframe{width:240px;height:135px;border:0;display:block}
+ #host{height:0;overflow:hidden}
 </style>
 </head>
 <body>
@@ -16,37 +17,37 @@
 <script src="https://www.youtube.com/iframe_api"></script>
 <script>
 var IDS = (new URLSearchParams(location.search).get('ids') || '').split(',').map(function(s){return s.trim();}).filter(Boolean);
-var rows = [], idx = 0, player = null, timer = null, stateNow = -1, errNow = null, lastTitle = '';
-var out = document.getElementById('out');
+var rows = [], out = document.getElementById('out');
+var player = null, stateNow = -1, errNow = null, titleNow = '';
 function paint(){ out.textContent = rows.join('\n'); }
-function finish(){ out.textContent = rows.join('\n') + '\nDONE'; document.title = 'DONE'; }
+function done(){ out.textContent = rows.join('\n') + '\nDONE'; document.title = 'DONE'; }
 function onYouTubeIframeAPIReady(){
   player = new YT.Player('host', {
-    width: 320, height: 180, videoId: IDS[0] || '',
-    playerVars: {autoplay: 0, rel: 0, playsinline: 1, origin: location.origin},
+    width: 240, height: 135, videoId: '',
+    playerVars: {autoplay: 1, mute: 1, rel: 0, playsinline: 1, origin: location.origin, controls: 0},
     events: {
-      onReady: function(){ next(0); },
+      onReady: function(){ player.mute(); next(0); },
       onError: function(e){ errNow = e.data; },
       onStateChange: function(e){ stateNow = e.data; }
     }
   });
 }
 function next(i){
-  if(i >= IDS.length){ finish(); return; }
+  if(i >= IDS.length){ done(); return; }
   var id = IDS[i];
-  errNow = null; stateNow = -1; lastTitle = '';
-  try{ player.loadVideoById(id); }catch(e){ rows.push(id + ' | LOADERR | ' + e); paint(); setTimeout(function(){ next(i+1); }, 400); return; }
+  errNow = null; stateNow = -1; titleNow = '';
+  try{ player.mute(); player.loadVideoById(id); }catch(e){ rows.push(id + ' | LOADERR'); paint(); setTimeout(function(){ next(i+1); }, 300); return; }
   var waited = 0;
-  timer = setInterval(function(){
+  var t = setInterval(function(){
     waited += 500;
-    try{ var d = player.getVideoData ? player.getVideoData() : null; if(d && d.title) lastTitle = d.title; }catch(e){}
-    var done = (errNow !== null) || (stateNow === 1 || stateNow === 3 || stateNow === 5) || waited >= 6000;
-    if(!done) return;
-    clearInterval(timer);
-    var verdict = (errNow !== null) ? ('ERR' + errNow) : (stateNow === 1 ? 'PLAY' : 'ST' + stateNow);
-    rows.push(id + ' | ' + verdict + ' | ' + (lastTitle || '').slice(0,70));
+    try{ var d = player.getVideoData ? player.getVideoData() : null; if(d && d.title) titleNow = d.title; }catch(e){}
+    var hit = (errNow !== null) || stateNow === 1;
+    if(!hit && waited < 15000) return;
+    clearInterval(t);
+    var verdict = (errNow !== null) ? ('ERR' + errNow) : (stateNow === 1 ? 'PLAY' : 'ST' + stateNow + '/TO');
+    rows.push(id + ' | ' + verdict + ' | ' + (titleNow || '').slice(0,60));
     paint();
-    setTimeout(function(){ next(i+1); }, 500);
+    setTimeout(function(){ next(i+1); }, 400);
   }, 500);
 }
 </script>
