@@ -7,7 +7,7 @@
   "scope": "/oopstube/",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#FFFFFF",
   "theme_color": "#FF0000",
   "lang": "ko",
