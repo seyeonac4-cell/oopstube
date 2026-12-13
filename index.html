@@ -215,6 +215,7 @@ body.watching .top{display:none}
 .act.on{background:var(--ink);color:#fff}
 .act.pri{background:var(--yt);color:#fff}
 .act.ghost{background:#fff;border:1.5px solid var(--line2)}
+#vUnlock{width:100%;justify-content:center;margin-top:10px}
 .seekrow{display:flex;align-items:center;gap:9px;padding:8px 0 2px}
 .seekrow .tm{font-size:11.5px;font-weight:800;color:var(--ink2);font-variant-numeric:tabular-nums;flex:0 0 auto}
 input[type=range].rg{-webkit-appearance:none;appearance:none;flex:1;height:20px;background:transparent;margin:0}
@@ -256,6 +257,50 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
 .nrow.now{background:#FFF6F6;border-radius:10px;padding:8px 6px}
 .nrow.now .a{color:var(--yt-d)}
 .nrow .nowmark{flex:0 0 auto;font-size:10px;font-weight:900;color:var(--yt);align-self:center}
+
+/* ---------------- ⛶ 전체화면(몰입) 모드 ----------------
+   · .watch 에 .fs 가 붙으면 화면 전체를 영상 스테이지로 쓴다
+     — Fullscreen API는 그대로 쓰고, 설치형 앱·삼성 인터넷처럼 막히는 곳에서도
+       같은 화면이 나오도록 레이아웃은 .fs 클래스 하나로 처리한다.
+   · 제목·채널·설명·다음 영상 목록(.upnext)은 숨기고,
+     재생 컨트롤만 하단 얇은 반투명 한 줄(#ctrl)로 남긴다.
+   ------------------------------------------------------------ */
+.watch .ctrl{display:block}
+.watch.fs{position:fixed;inset:0;z-index:70;background:#000;overflow:hidden;min-height:0}
+body.fs-lock{overflow:hidden}
+.watch.fs .wbar{display:none}
+.watch.fs .playerwrap{position:absolute;inset:0;max-width:none;margin:0;background:#000;
+  display:flex;align-items:center;justify-content:center}
+.watch.fs .player{flex:0 0 auto;width:min(100vw,177.78vh);height:min(56.25vw,100vh);
+  aspect-ratio:auto;max-width:none}
+.watch.fs .winfo{position:absolute;left:0;right:0;bottom:0;z-index:30;max-width:none;margin:0;padding:0;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.42) 45%,rgba(0,0,0,.78) 100%)}
+.watch.fs .wtitle,.watch.fs .wsub,.watch.fs .wchan,.watch.fs .wdesc,.watch.fs .seekhint{display:none}
+.watch.fs .upnext{display:none}
+.watch.fs .ctrl{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.watch.fs .ctrl .wacts,.watch.fs .ctrl .unlockrow{display:contents}
+.watch.fs .seekrow{order:5;flex:1 1 120px;min-width:110px;padding:0;gap:6px}
+.watch.fs .seekrow .tm{color:rgba(255,255,255,.88)}
+.watch.fs .act{height:36px;padding:0 11px;font-size:12.5px;color:#fff;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24)}
+.watch.fs .act.ghost{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);color:#fff}
+.watch.fs .act.pri{background:var(--yt);border-color:var(--yt);color:#fff}
+.watch.fs .act.on{background:#fff;color:#0F0F0F;border-color:#fff}
+.watch.fs input[type=range].rg::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--yt) 0 var(--p,0%),rgba(255,255,255,.36) var(--p,0%) 100%)}
+.watch.fs input[type=range].rg::-moz-range-track{background:rgba(255,255,255,.36)}
+.watch.fs input[type=range].rg::-webkit-slider-thumb{box-shadow:0 0 0 3px rgba(0,0,0,.35)}
+.watch.fs #vBack10{order:1}
+.watch.fs #vToggle{order:2}
+.watch.fs #vFwd10{order:3}
+.watch.fs #vRestart{order:4}
+.watch.fs #vUnlock{order:6;width:auto;margin:0;justify-content:flex-start}
+.watch.fs #vFs2{order:7}
+.watch.fs #vClose{order:8}
+@media (max-width:620px){
+  .watch.fs .ctrl{flex-wrap:wrap;row-gap:7px}
+  .watch.fs .seekrow{order:0;flex:1 1 100%;min-width:0}
+}
 
 /* ---------------- 엄마 PIN · OTT ---------------- */
 .modal{position:fixed;inset:0;z-index:80;display:grid;align-items:end;justify-items:center;
@@ -406,6 +451,7 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
   </div>
 
   <div class="winfo">
+   <div class="ctrl" id="ctrl">
     <h1 class="wtitle" id="vTitle">영상</h1>
     <p class="wsub" id="vSub"></p>
 
@@ -413,6 +459,7 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
       <button class="act pri" id="vToggle" type="button">▶ 재생</button>
       <button class="act" id="vBack10" type="button">⏪ 10초</button>
       <button class="act" id="vFwd10" type="button">⏩ 10초</button>
+      <button class="act ghost" id="vRestart" type="button">↩ 처음부터</button>
       <button class="act ghost" id="vFs2" type="button">⛶ 전체화면</button>
       <button class="act ghost" id="vClose" type="button">✕ 닫기</button>
     </div>
@@ -432,7 +479,8 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
 
     <p class="wdesc" id="vDesc"></p>
 
-    <div class="unlockrow"><button class="act ghost" id="vUnlock" type="button" style="width:100%;justify-content:center;margin-top:10px">🔓 광고 건너뛰기 · 화면 조작</button></div>
+    <div class="unlockrow"><button class="act ghost" id="vUnlock" type="button">🔓 광고 건너뛰기 · 화면 조작</button></div>
+   </div>
   </div>
 
   <div class="upnext">
@@ -733,6 +781,7 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
      2. 화면 전환 (홈 ↔ 시청)
      ============================================================ */
   function showHome(){
+    if(fsOn()) exitFs();
     $('watch').hidden = true;
     $('home').hidden = false;
     document.body.classList.remove('watching');
@@ -1038,7 +1087,7 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
     save(); paintUse();
   }
   function restShown(){ try{ return localStorage.getItem(KEY + '.rest') === today(); }catch(e){ return false; } }
-  function showRest(){ try{ localStorage.setItem(KEY + '.rest', today()); }catch(e){} $('rest').hidden = false; }
+  function showRest(){ try{ localStorage.setItem(KEY + '.rest', today()); }catch(e){} if(fsOn()) exitFs(); $('rest').hidden = false; }
 
   /* 유튜브 → 우리 쪽 메시지 */
   window.addEventListener('message', function(e){
@@ -1113,31 +1162,56 @@ input[type=range].rg::-moz-range-thumb{width:14px;height:14px;border:0;border-ra
   $('wBack').addEventListener('click', function(){ sfx(); closeWatch(); });
   $('wHome').addEventListener('click', function(){ sfx(); closeWatch(); });
 
-  /* 전체화면 (플레이어만) */
-  var fsBox = $('vFrame');
+  /* ============================================================
+     ⛶ 전체화면(몰입) — 화면 전체를 영상 스테이지로
+     · Fullscreen API가 되면 그대로 쓰고, 설치형 앱·삼성 인터넷처럼 막히는 곳에서도
+       같은 화면이 나오도록 레이아웃은 .fs 클래스로 똑같이 잡는다.
+     · 전체화면에선 제목·채널·설명·다음 영상 목록을 숨기고, 하단 반투명 한 줄(#ctrl)에
+       시크바·10초·멈춤·처음부터·광고 건너뛰기·작게 보기만 남긴다.
+     · 유튜브 탈출 방지 막(#vHit)은 영상 위(z 5)에 그대로 있고, 컨트롤 줄(z 30)이 그 위에 뜬다.
+     ============================================================ */
+  var fsBox = $('watch');
   function fsEl(){ return document.fullscreenElement || document.webkitFullscreenElement || null; }
-  function fsOn(){ return fsEl() === fsBox; }
-  function paintVs(){
-    var on = fsOn();
-    $('vFs2').textContent = on ? '🗗 작게 보기' : '⛶ 전체화면';
+  function fsApiOn(){ return fsEl() === fsBox; }
+  function fsApi(){ return !!(fsBox.requestFullscreen || fsBox.webkitRequestFullscreen); }
+  function fsOn(){ return $('watch').classList.contains('fs'); }
+  function paintVs(){ $('vFs2').textContent = fsOn() ? '🗗 작게 보기' : '⛶ 전체화면'; }
+  function applyFs(on){
+    $('watch').classList.toggle('fs', on);
+    document.body.classList.toggle('fs-lock', on);
+    paintVs();
+    if(on){ try{ window.scrollTo(0, 0); }catch(e){} }
   }
   function enterFs(){
+    applyFs(true);              /* 먼저 화면부터 크게 — API가 늦거나 막혀도 바로 확대된다 */
     var req = fsBox.requestFullscreen || fsBox.webkitRequestFullscreen;
-    if(req){ try{ req.call(fsBox); }catch(e){} } else { toast('이 브라우저는 전체화면을 지원하지 않아요'); }
+    if(req){
+      try{
+        var p = req.call(fsBox);
+        if(p && p.catch) p.catch(function(){});
+      }catch(e){}
+    }
   }
   function exitFs(){
+    applyFs(false);
     try{
       var ex = document.exitFullscreen || document.webkitExitFullscreen;
       if(fsEl() && ex) ex.call(document);
     }catch(e){}
   }
-  $('vFs2').addEventListener('click', function(){
-    sfx();
-    if(fsOn()) exitFs(); else enterFs();
-    setTimeout(paintVs, 200);
+  function toggleFs(){ if(fsOn()) exitFs(); else enterFs(); }
+  function onFsChange(){
+    /* 시스템 뒤로가기·ESC로 전체화면을 나온 경우 */
+    if(fsOn() && !fsApiOn() && fsApi()) applyFs(false);
+    paintVs();
+  }
+  $('vFs2').addEventListener('click', function(){ sfx(); toggleFs(); });
+  $('vRestart').addEventListener('click', function(){ sfx(); seekToTime(0); });
+  document.addEventListener('fullscreenchange', onFsChange);
+  document.addEventListener('webkitfullscreenchange', onFsChange);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && fsOn() && !fsApiOn()) exitFs();
   });
-  document.addEventListener('fullscreenchange', paintVs);
-  document.addEventListener('webkitfullscreenchange', paintVs);
 
   /* ============================================================
      5. 칩 · 카드 클릭
