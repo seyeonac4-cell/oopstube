@@ -3019,7 +3019,7 @@ window.OOPSTUBE = {
    "key": "read",
    "name": "📖 영어 원서 Read Aloud",
    "emoji": "📖",
-   "tag": "36편",
+   "tag": "40편",
    "desc": "Wonder · The Wild Robot · Holes를 원어민 낭독으로 — 챕터별로 이어 들을 수 있어요.",
    "chips": "Wonder · Wild Robot · Holes",
    "sections": [
