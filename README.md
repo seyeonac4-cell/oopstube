@@ -12,7 +12,7 @@
 | 파일 | 역할 |
 | --- | --- |
 | `index.html` | 앱 본체(진짜 유튜브 피드 스타일 UI, 엄마 PIN 허락 OTT) |
-| `oopstube-data.js` | 영상 목록(7개 폴더, 277편) |
+| `oopstube-data.js` | 영상 목록(9개 폴더, 376편) |
 | `manifest.json` | PWA 매니페스트(`/oopstube/` 기준) |
 | `sw.js` | 오프라인 껍데기 캐시 + 설치 인식용 서비스 워커 |
 | `pwa-install.js` | 화면 구석 「앱으로 설치」 알약 버튼 |

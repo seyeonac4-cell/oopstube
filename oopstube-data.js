@@ -1,7 +1,7 @@
 window.OOPSTUBE = {
  "v": 1,
- "updated": "2026-12-13",
- "note": "아이들 안전 영상 목록 — 전부 공식 채널의 임베드 허용(oembed 200) 확인본 · 2026-12-13 한국(KR) 지역 재생 가능 여부까지 확인",
+ "updated": "2026-12-16",
+ "note": "아이들 안전 영상 목록 — 전부 공식 채널의 임베드 허용(oembed 200) 확인본 · 2026-12-16 한국(KR) 지역 재생 가능 여부까지 확인",
  "folders": [
   {
    "key": "comedy",
@@ -256,7 +256,7 @@ window.OOPSTUBE = {
    "emoji": "🐆",
    "tag": "영어·한국어 다큐",
    "desc": "동물·과학·서바이벌을 영어와 한국어로 — “만약 ~한다면?” 상상 놀이와 집에서 하는 실험까지 한곳에 모았어요.",
-   "chips": "Wild Kratts · AumSum · Dr. Binocs · 고구마머리 · 에밀리 원더랩",
+   "chips": "Wild Kratts · What If · AumSum · Dr. Binocs · 고구마머리 · 에밀리 원더랩 · MinuteEarth",
    "sections": [
     {
      "key": "wild",
@@ -423,6 +423,20 @@ window.OOPSTUBE = {
          "ko": "척추"
         }
        ]
+      },
+      {
+       "id": "F7e4182YS2Y",
+       "t": "Wild Kratts | Amazing Chameleon Powers | New Compilation",
+       "k": "카멜레온의 색 바꾸기부터 혀 사냥까지 총정리",
+       "ch": "Wild Kratts",
+       "len": "1:01:06"
+      },
+      {
+       "id": "pcubAQxL59A",
+       "t": "Wild Kratts | Leaping Lizards | Draco Lizards, Komodo Dragons & More",
+       "k": "날아다니는 도마뱀부터 코모도왕도마뱀까지",
+       "ch": "Wild Kratts",
+       "len": "20:25"
       }
      ]
     },
@@ -523,6 +537,20 @@ window.OOPSTUBE = {
          "ko": "영원히, 평생"
         }
        ]
+      },
+      {
+       "id": "f9UiLDJFYnw",
+       "t": "What If | TON-618 is stranger than we think...",
+       "k": "우주에서 가장 이상한 블랙홀 TON-618",
+       "ch": "What If",
+       "len": "25:27"
+      },
+      {
+       "id": "2nO8JEVBsq4",
+       "t": "What If | The Solar System Is Much Bigger Than You Think",
+       "k": "태양계는 생각보다 훨씬 크다 — 2시간 장편",
+       "ch": "What If",
+       "len": "2:12:19"
       }
      ]
     },
@@ -896,6 +924,20 @@ window.OOPSTUBE = {
          "ko": "제국"
         }
        ]
+      },
+      {
+       "id": "C7NEj5te4L4",
+       "t": "MinuteEarth | Molting Is Horrifying",
+       "k": "허물벗기(molting)는 왜 그렇게 무서울까",
+       "ch": "MinuteEarth",
+       "len": "2:50"
+      },
+      {
+       "id": "rXba_rlNCjo",
+       "t": "MinuteEarth | Why Green Mammals Don’t Exist",
+       "k": "초록색 털을 가진 포유류는 왜 없을까",
+       "ch": "MinuteEarth",
+       "len": "3:16"
       }
      ]
     },
@@ -949,6 +991,586 @@ window.OOPSTUBE = {
          "ko": "낯선 사람"
         }
        ]
+      },
+      {
+       "id": "v6dU0hWhzQQ",
+       "t": "Junior MasterChef Australia | These Junior Chefs Made INCREDIBLE Desserts!",
+       "k": "주니어 마스터셰프 — 어린 셰프들의 디저트 대결",
+       "ch": "Junior MasterChef Australia",
+       "len": "1:21:58"
+      },
+      {
+       "id": "SuNbe9Emm2A",
+       "t": "Food Network | Adorable Sibling Duos on Baking Championship: Next Gen",
+       "k": "베이킹 챔피언십 — 남매 팀 대결",
+       "ch": "Food Network",
+       "len": "20:12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "science",
+   "name": "🔬 영어 과학·탐구 15채널",
+   "emoji": "🔬",
+   "tag": "초3~중학생",
+   "desc": "구독 중인 15개 채널에서 아이들이 보기 좋은 영상만 골랐어요 — 실험·우주·동물·역사·추리까지, 전부 한국에서 실제로 재생되는 공식 영상이에요.",
+   "chips": "사이언스 맥스 · 크런치랩스 · 쿠르츠게작트 · TED-Ed · 크래시코스 · BBC 어스 · 내셔널지오 키즈",
+   "sections": [
+    {
+     "key": "scimax",
+     "name": "🧪 사이언스 맥스 (Science Max)",
+     "desc": "집에서 하는 실험부터 자석·물 실험까지, 커다랗게 키워서 보여 주는 과학 실험 쇼",
+     "items": [
+      {
+       "id": "9VqHMq-MxMo",
+       "t": "Super Strong Magnets! Crazy Magnetic Experiments",
+       "k": "초강력 자석 실험 장편 모음",
+       "ch": "Science Max - Scholastic",
+       "len": "2:01:08"
+      },
+      {
+       "id": "nqlwLBPOg9k",
+       "t": "Water Tricks That Will Blow Your Mind!",
+       "k": "물 한 컵으로 마술 같은 실험 장편",
+       "ch": "Science Max - Scholastic",
+       "len": "1:58:16"
+      },
+      {
+       "id": "8Tu85BjWsJ4",
+       "t": "Experiments at Home | Science Experiments",
+       "k": "집에서 바로 따라 하는 실험 20분 모음",
+       "ch": "Science Max - Scholastic",
+       "len": "22:14"
+      }
+     ]
+    },
+    {
+     "key": "crunch",
+     "name": "⚙️ 크런치랩스 (CrunchLabs · Mark Rober)",
+     "desc": "NASA 출신 마크 로버의 공학 실험실 — 골프공·레이스·자석으로 ‘진짜 되는지’ 직접 만들어 봐요",
+     "items": [
+      {
+       "id": "klyUCpCmgz8",
+       "t": "Engineers vs Red Bull's Craziest Race",
+       "k": "엔지니어 팀 vs 레드불, 가장 미친 레이스",
+       "ch": "CrunchLabs",
+       "len": "12:05"
+      },
+      {
+       "id": "mvtPrx57G64",
+       "t": "What Stops a 400 MPH Golf Ball?",
+       "k": "시속 650km 골프공을 멈추려면",
+       "ch": "CrunchLabs",
+       "len": "11:15"
+      },
+      {
+       "id": "QMFrtyT5a2k",
+       "t": "Making Impossible Items Float",
+       "k": "뜰 수 없는 물건을 공중에 띄우는 방법",
+       "ch": "CrunchLabs",
+       "len": "20:47"
+      }
+     ]
+    },
+    {
+     "key": "kgs",
+     "name": "🌌 쿠르츠게작트 (Kurzgesagt)",
+     "desc": "귀여운 애니메이션으로 우주·뇌·자연을 설명하는 채널. 영어 자막과 함께 보면 좋아요",
+     "items": [
+      {
+       "id": "or7HNFrK3Lg",
+       "t": "Something Is Very Wrong Inside Neptune",
+       "k": "해왕성 안에서 벌어지는 이상한 일",
+       "ch": "Kurzgesagt – In a Nutshell",
+       "len": "14:00"
+      },
+      {
+       "id": "PqtggjVAi8M",
+       "t": "How Are Memories Stored Inside Your Brain?",
+       "k": "기억은 뇌 어디에 어떻게 저장될까",
+       "ch": "Kurzgesagt – In a Nutshell",
+       "len": "13:56"
+      },
+      {
+       "id": "pHJIhxZEoxg",
+       "t": "Why Are There No Holes Around Trees?",
+       "k": "나무 둘레에 구멍을 파면 왜 안 될까",
+       "ch": "Kurzgesagt – In a Nutshell",
+       "len": "11:21"
+      }
+     ]
+    },
+    {
+     "key": "teded",
+     "name": "🧠 TED-Ed",
+     "desc": "5~7분 애니메이션 교양 수업 — ‘왜?’를 그림으로 풀어 줘요",
+     "items": [
+      {
+       "id": "hrISPUpa3sc",
+       "t": "How to walk correctly - Allegra Pearl",
+       "k": "제대로 걷는 법 — 자세와 발 디디기",
+       "ch": "TED-Ed",
+       "len": "5:42"
+      },
+      {
+       "id": "1IVlILdETAw",
+       "t": "What happens if you accidentally eat moldy food? - Josephine Wee",
+       "k": "곰팡이 핀 음식을 모르고 먹으면",
+       "ch": "TED-Ed",
+       "len": "5:37"
+      },
+      {
+       "id": "y5uNG-0_HpA",
+       "t": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+       "k": "세계에서 가장 위험한 병의 비밀",
+       "ch": "TED-Ed",
+       "len": "7:06"
+      }
+     ]
+    },
+    {
+     "key": "cc",
+     "name": "📚 크래시코스 (CrashCourse)",
+     "desc": "미국 교실 과학 수업을 10분으로 — 지구과학·화산·화성 이야기부터",
+     "items": [
+      {
+       "id": "TMTLNFv5MQE",
+       "t": "The Geology of Mars: Crash Course Geology #25",
+       "k": "화성의 지질학 — 붉은 행성 땅속 이야기",
+       "ch": "CrashCourse",
+       "len": "11:33"
+      },
+      {
+       "id": "BMZbbewOLvU",
+       "t": "Volcanoes Explained: Crash Course Geology #13",
+       "k": "화산은 왜 폭발할까",
+       "ch": "CrashCourse",
+       "len": "10:59"
+      },
+      {
+       "id": "mIIJd66Ycr8",
+       "t": "How old is the Earth?: Crash Course Geology #17",
+       "k": "지구 나이는 어떻게 알까",
+       "ch": "CrashCourse",
+       "len": "11:16"
+      }
+     ]
+    },
+    {
+     "key": "found",
+     "name": "✈️ 파운드 앤 익스플레인드 (Found And Explained)",
+     "desc": "비행기·헬기·배의 ‘있었는데 이상한’ 공학 이야기 — 왜 그렇게 만들었는지 풀어 줘요",
+     "items": [
+      {
+       "id": "QEvZ5MCllOg",
+       "t": "They called this plane the Fireball... and yea :(",
+       "k": "불덩이(Fireball)라는 별명을 얻은 비행기",
+       "ch": "Found And Explained",
+       "len": "15:09"
+      },
+      {
+       "id": "KHDJilBD2UM",
+       "t": "What happened to Stealth Helicopters?",
+       "k": "스텔스 헬리콥터는 왜 사라졌을까",
+       "ch": "Found And Explained",
+       "len": "23:33"
+      },
+      {
+       "id": "uQKBbZQeGjw",
+       "t": "The incredible Soviet bomber... that they set on fire",
+       "k": "불을 지른 소련 폭격기의 정체",
+       "ch": "Found And Explained",
+       "len": "13:16"
+      }
+     ]
+    },
+    {
+     "key": "evo",
+     "name": "🦕 에볼루션 익스플레인드 (Evolution Explained)",
+     "desc": "캄브리아기 폭발부터 공룡 시대 하늘, 사하라가 초원이던 시절까지 — 진화와 자연사",
+     "items": [
+      {
+       "id": "CSMp7hjAfwc",
+       "t": "Why Did Animals Suddenly Appear?",
+       "k": "동물은 왜 갑자기 나타났을까 (캄브리아기 폭발)",
+       "ch": "Evolution Explained",
+       "len": "19:51"
+      },
+      {
+       "id": "EKDXA-hq9Ls",
+       "t": "What Ruled the skies during the age of Dinosaurs?",
+       "k": "공룡 시대, 하늘을 지배한 것은?",
+       "ch": "Evolution Explained",
+       "len": "13:49"
+      },
+      {
+       "id": "OFDPDvJ0vro",
+       "t": "Before the Sahara Was a Desert",
+       "k": "사하라가 사막이 되기 전의 모습",
+       "ch": "Evolution Explained",
+       "len": "14:35"
+      }
+     ]
+    },
+    {
+     "key": "bbce",
+     "name": "🌍 BBC 어스 (BBC Earth)",
+     "desc": "데이비드 애튼버러의 자연 다큐 — 3분 클립으로 고래·문어·바다를 만나요",
+     "items": [
+      {
+       "id": "9JIUcYPIRSM",
+       "t": "What Happens When Whales and Humans Compete for Food? | Blue Planet III",
+       "k": "사람과 고래가 같은 먹이를 노리면",
+       "ch": "BBC Earth",
+       "len": "3:11"
+      },
+      {
+       "id": "jk4S1R8zp1M",
+       "t": "The Octopus that Walks on Land | Blue Planet III",
+       "k": "땅 위를 걸어 다니는 문어",
+       "ch": "BBC Earth",
+       "len": "3:30"
+      },
+      {
+       "id": "r3nAJTJevek",
+       "t": "The Mysterious Case of Sea Urchins Wearing Hats | Blue Planet III",
+       "k": "성게가 모자를 쓰고 다니는 이유",
+       "ch": "BBC Earth",
+       "len": "3:15"
+      }
+     ]
+    },
+    {
+     "key": "bbcek",
+     "name": "🐶 BBC 어스 키즈 (BBC Earth Kids)",
+     "desc": "아이 눈높이 동물·자연 — 강아지부터 공룡·농장 동물까지",
+     "items": [
+      {
+       "id": "p4NFktDA0Jo",
+       "t": "Learn About Farm Friends! | Animal Facts",
+       "k": "농장 친구들 동물 상식",
+       "ch": "BBC Earth Kids",
+       "len": "28:24"
+      },
+      {
+       "id": "-2PSwzLuwb0",
+       "t": "The Fastest, Weirdest & Fiercest Dinosaurs! | Walking With Dinosaurs",
+       "k": "가장 빠르고 이상하고 사나운 공룡들",
+       "ch": "BBC Earth Kids",
+       "len": "15:02"
+      },
+      {
+       "id": "h0Dq7Sx0QNA",
+       "t": "Hungry Pups Want More Food! | Wonderful World Of Puppies",
+       "k": "배고픈 강아지들의 밥 달라고 조르기",
+       "ch": "BBC Earth Kids",
+       "len": "9:44"
+      }
+     ]
+    },
+    {
+     "key": "natgeo",
+     "name": "🦁 내셔널지오 키즈 (Nat Geo Kids)",
+     "desc": "3~6분 동물 클립 — 국립공원 야생동물, 위장의 달인, 아기 펭귄",
+     "items": [
+      {
+       "id": "Bh9CiVuFFmA",
+       "t": "Wildest Animals of America's National Parks!",
+       "k": "미국 국립공원의 야생동물",
+       "ch": "Nat Geo Kids",
+       "len": "2:58"
+      },
+      {
+       "id": "oOLDIXq5n7k",
+       "t": "Nature's Ultimate Hide & Seek Masters!",
+       "k": "숨바꼭질 최강자 — 다 찾을 수 있나요?",
+       "ch": "Nat Geo Kids",
+       "len": "3:58"
+      },
+      {
+       "id": "ziUQS2I_Lco",
+       "t": "Baby Penguins: Fluffy Chicks to Deep-Sea Divers!",
+       "k": "아기 펭귄이 다이버가 되기까지",
+       "ch": "Nat Geo Kids",
+       "len": "6:08"
+      }
+     ]
+    },
+    {
+     "key": "terra",
+     "name": "🕷️ 테라그린 (TerraGreen)",
+     "desc": "집에서 정말 키워 보는 생물들 — 바다생물, 거미, 곤충. 징그러워도 신기해요",
+     "items": [
+      {
+       "id": "GIPHR-ipceM",
+       "t": "I Got 3 Levels of Sea Creature Pets!",
+       "k": "바다생물 3단계로 키워 보기",
+       "ch": "TerraGreen",
+       "len": "21:29"
+      },
+      {
+       "id": "7O3Dm1YCCq0",
+       "t": "I Got a Pet Spider Worm... (spits webs)",
+       "k": "거미줄을 뿜는 애벌레를 키운다면",
+       "ch": "TerraGreen",
+       "len": "16:19"
+      },
+      {
+       "id": "Y9Ai6TRbeU0",
+       "t": "Black Widow vs. Tarantula",
+       "k": "검은과부거미 vs 타란툴라",
+       "ch": "TerraGreen",
+       "len": "17:48"
+      }
+     ]
+    },
+    {
+     "key": "aumsci",
+     "name": "🤔 어썸사이언스 (AumSum's Science)",
+     "desc": "‘만약에…?’ 상상으로 시작하는 과학 애니메이션 — 의자, 기름, 바나나가 사라지면?",
+     "items": [
+      {
+       "id": "bAxUqXBmFI4",
+       "t": "What if Chairs Disappeared?",
+       "k": "의자가 사라진다면 어떻게 될까",
+       "ch": "AumSum's Science",
+       "len": "8:04"
+      },
+      {
+       "id": "MpvjwzdcDDU",
+       "t": "What if we were Made of Oil?",
+       "k": "우리 몸이 기름으로 되어 있다면",
+       "ch": "AumSum's Science",
+       "len": "8:56"
+      },
+      {
+       "id": "7uJdNSmHjyY",
+       "t": "What if we were Made of Bananas?",
+       "k": "우리가 바나나로 만들어졌다면",
+       "ch": "AumSum's Science",
+       "len": "11:20"
+      }
+     ]
+    },
+    {
+     "key": "binocs2",
+     "name": "🩺 닥터 바이녹스 (Peekaboo Kidz)",
+     "desc": "5분 안에 하나씩 알려 주는 몸·동물·자연 이야기",
+     "items": [
+      {
+       "id": "42tjLk6QN5A",
+       "t": "Why Does Your Tongue Stick to a Frozen Pole?",
+       "k": "혀가 얼음 기둥에 붙는 이유",
+       "ch": "Peekaboo Kidz",
+       "len": "5:18"
+      },
+      {
+       "id": "I8JsO1K9oh8",
+       "t": "What Happens If You Never Clean Your Nose?",
+       "k": "코를 한 번도 안 파면 어떻게 될까",
+       "ch": "Peekaboo Kidz",
+       "len": "6:15"
+      },
+      {
+       "id": "Au7BadsQKug",
+       "t": "Why We Need Dung Beetles?",
+       "k": "쇠똥구리는 왜 필요할까",
+       "ch": "Peekaboo Kidz",
+       "len": "6:13"
+      }
+     ]
+    },
+    {
+     "key": "detect",
+     "name": "🔍 디텍티브 메훌 (Detective Mehul English)",
+     "desc": "영어로 듣는 추리 수수께끼 — 단서를 따라 범인을 찾아보세요",
+     "items": [
+      {
+       "id": "20iTT1qqZ9I",
+       "t": "Detective IQ ( Case 34 ) - Aalia Robbed a Bank",
+       "k": "은행 강도 사건 — 범인은 누구?",
+       "ch": "Detective Mehul English",
+       "len": "8:10"
+      },
+      {
+       "id": "zJ_HYx9eRTs",
+       "t": "Detective IQ ( Case 33 ) - The Carnival Food Heist",
+       "k": "축제 음식 도난 사건",
+       "ch": "Detective Mehul English",
+       "len": "12:06"
+      },
+      {
+       "id": "fo9Y2zf49Yg",
+       "t": "Detective IQ ( Case 32 ) - The Mystery of the Missing Golden Crown",
+       "k": "사라진 황금 왕관의 비밀",
+       "ch": "Detective Mehul English",
+       "len": "11:32"
+      }
+     ]
+    },
+    {
+     "key": "amazed",
+     "name": "🤯 빔 어메이즈드 (BE AMAZED)",
+     "desc": "긴 장편 팩트 다큐 — 다른 행성에서 산다면, 세상을 비교하는 상상",
+     "items": [
+      {
+       "id": "DlKDasr197o",
+       "t": "Let's See How We'd Live On Other Planets",
+       "k": "다른 행성에서 산다면 어떻게 살까",
+       "ch": "BE AMAZED",
+       "len": "37:26"
+      },
+      {
+       "id": "L7JAAKywYQY",
+       "t": "Mind Bending Comparisons You Won't Get Your Head Around",
+       "k": "머리가 아플 만큼 큰 규모 비교",
+       "ch": "BE AMAZED",
+       "len": "37:03"
+      },
+      {
+       "id": "L_uc963D10M",
+       "t": "The Most Ridiculous Intersections Ever Built",
+       "k": "세상에서 가장 엉뚱한 교차로",
+       "ch": "BE AMAZED",
+       "len": "31:41"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sitcom",
+   "name": "🍿 유익한 시트콤 (영어·한국어)",
+   "emoji": "🍿",
+   "tag": "초3~중학생",
+   "desc": "한 편 10~25분 가족 시트콤 — 디즈니·니켈로디언·MBC 공식 채널에서 아이가 봐도 괜찮은 에피소드와 클립만 골랐어요. 전부 한국에서 실제로 재생되는 임베드예요.",
+   "chips": "제시 · 리브와 매디 · 오스틴&앨리 · 헨리 데인저 · 호러블 히스토리스 · 하이킥",
+   "sections": [
+    {
+     "key": "disney",
+     "name": "🏰 디즈니 채널",
+     "desc": "10대 가족 시트콤 1화부터 — 영어 듣기 첫걸음으로 좋아요",
+     "items": [
+      {
+       "id": "fHDqCQQsMX8",
+       "t": "The First Episode of JESSIE! | S1 E1 | Full Episode",
+       "k": "제시 1화 — 시골에서 뉴욕 아이 돌보미가 된 소녀",
+       "ch": "Disney Channel",
+       "len": "24:33"
+      },
+      {
+       "id": "LDv4SxlAO9k",
+       "t": "Liv and Maddie First FULL Episode “Twin-A-Rooney”!",
+       "k": "리브와 매디 1화 — 정반대 쌍둥이의 하루",
+       "ch": "Disney Channel",
+       "len": "23:18"
+      },
+      {
+       "id": "Gqgh7WQYKDw",
+       "t": "Rockers & Writers | Full Episode | Austin & Ally | S1 E1",
+       "k": "오스틴 & 앨리 1화 — 노래하는 소년과 가사 쓰는 소녀",
+       "ch": "Disney Channel",
+       "len": "26:02"
+      },
+      {
+       "id": "OYX5HgcKvLA",
+       "t": "First! 🎥 | S1 E1 | Full Episode | Bizaardvark",
+       "k": "비자드바크 1화 — 장난 영상 올리는 두 친구",
+       "ch": "Disney Channel",
+       "len": "23:13"
+      },
+      {
+       "id": "MKQfp0tXs-k",
+       "t": "Fright Knight - Clip - Good Luck Charlie",
+       "k": "굿 럭 찰리 — 놀이공원 유령의 집",
+       "ch": "Disney Channel",
+       "len": "1:47"
+      }
+     ]
+    },
+    {
+     "key": "nick",
+     "name": "📺 니켈로디언",
+     "desc": "헨리 데인저 · 썬더맨즈 — 웃음과 슈퍼히어로 액션",
+     "items": [
+      {
+       "id": "nDQHYgr2w90",
+       "t": "'Kid Grounded' Official Clip | Henry Danger",
+       "k": "헨리 데인저 — 집에 갇힌 날",
+       "ch": "Nickelodeon",
+       "len": "1:42"
+      },
+      {
+       "id": "S9sOIOC_PXk",
+       "t": "Henry Is Leaving Swellview ⁉️ Henry Danger",
+       "k": "헨리 데인저 — 스웰뷰를 떠난다?",
+       "ch": "Nickelodeon",
+       "len": "3:31"
+      },
+      {
+       "id": "jfXpCPNSOYU",
+       "t": "The Thundermans Return Best Moments for 10 Minutes!",
+       "k": "썬더맨즈 명장면 10분",
+       "ch": "Nickelodeon",
+       "len": "9:48"
+      }
+     ]
+    },
+    {
+     "key": "hist",
+     "name": "🎭 호러블 히스토리스 (BBC)",
+     "desc": "노래와 코미디로 배우는 영국 역사 — 웃기지만 사실은 진짜 역사예요",
+     "items": [
+      {
+       "id": "HiqY8YK_7pw",
+       "t": "Silly Victorian Names | Vile Victorians",
+       "k": "빅토리아 시대의 웃긴 이름들",
+       "ch": "Horrible Histories",
+       "len": "2:45"
+      },
+      {
+       "id": "cmcW3AxpDTE",
+       "t": "The Vikings & Saxons | Viking History",
+       "k": "바이킹과 색슨족 이야기 30분",
+       "ch": "Horrible Histories",
+       "len": "30:27"
+      }
+     ]
+    },
+    {
+     "key": "mbc",
+     "name": "🇰🇷 한국 시트콤 (MBC 공식 · 영어 자막)",
+     "desc": "MBC 공식 채널의 하이킥 명장면 — 영어·스페인어 자막이 함께 나와요",
+     "items": [
+      {
+       "id": "FWmQc1--Fos",
+       "t": "[오분순삭] 기호3번 정해리, 준비된 반장 정해리!",
+       "k": "지붕뚫고 하이킥 — 반장 정해리의 등장",
+       "ch": "MBCentertainment",
+       "len": "5:03"
+      },
+      {
+       "id": "jmq8eBCh6cE",
+       "t": "[오분순삭] 빵꾸똥꾸를 빵꾸똥꾸라 부르지 못해 속터지는 해리!",
+       "k": "지붕뚫고 하이킥 — 빵꾸똥꾸 대소동",
+       "ch": "MBCentertainment",
+       "len": "5:11"
+      },
+      {
+       "id": "lHjq6OWKBu4",
+       "t": "[오분순삭] ★불금특집 십분순삭★ 지뚫킥 NG스페셜!",
+       "k": "지붕뚫고 하이킥 — NG 스페셜",
+       "ch": "MBCentertainment",
+       "len": "11:02"
+      },
+      {
+       "id": "cnE9lhq3IGs",
+       "t": "[#거침킥] 이미뇽 선생 골탕 먹이기에 진심인 이.싫.모 1탄",
+       "k": "거침없이 하이킥 — 선생님 골탕 먹이기",
+       "ch": "올끌 (All of MBClassic)",
+       "len": "15:28"
       }
      ]
     }
@@ -960,7 +1582,7 @@ window.OOPSTUBE = {
    "emoji": "🔥",
    "tag": "요즘 것",
    "desc": "친구들이랑 같이 웃는 밈·챌린지와, 5분이면 하나씩 똑똑해지는 한국어 유익 영상.",
-   "chips": "6-7 댄스 · 랜덤플레이댄스 · 사물궁이 · 리뷰엉이",
+   "chips": "6-7 댄스 · 랜덤플레이댄스 · 사물궁이 · 리뷰엉이 · 힙테이크 · 안될과학",
    "sections": [
     {
      "key": "meme",
@@ -1004,6 +1626,34 @@ window.OOPSTUBE = {
        "sum": "요즘 초등~중학생 사이에서 인기인 놀이가 '랜덤플레이댄스'예요. 정해진 순서 없이 노래가 랜덤으로 나오고, 그 노래의 안무를 아는 사람만 나와서 추는 놀이지요. 친구들끼리 하면 누가 몇 곡을 아는지 겨루는 게임이 되고, 혼자 할 때는 몸 푸는 운동이 돼요. 아래 영상은 12월 9일에 올라온 2026년 연말 버전이에요. 모르는 노래가 나오면 가만히 서 있다가 아는 노래가 나오면 따라 하면 돼요 — 틀려도 웃으면서 넘어가는 게 이 놀이의 규칙이에요.",
        "learn": "놀이 규칙: ① 노래를 크게 틀어요 ② 랜덤으로 곡이 바뀌어요 ③ 아는 곡이면 바로 나와서 춤! ④ 모르면 박수로 응원!",
        "words": []
+      },
+      {
+       "id": "LmUFMZdGK7Y",
+       "t": "힙테이크 | “틱톡 차트 1위” 🦈",
+       "k": "틱톡 차트 1위에 오른 상어 노래",
+       "ch": "힙테이크",
+       "len": "0:29"
+      },
+      {
+       "id": "h9vFzPu4Zv8",
+       "t": "ASTRO 아스트로 | 밤바라밤바라밤바라밤",
+       "k": "밤바라밤 밈 원본 7초",
+       "ch": "ASTRO 아스트로",
+       "len": "0:07"
+      },
+      {
+       "id": "q5GEU3EQy-4",
+       "t": "KBOPLAYLIST | 🩷자려고 누웠는데 양의지🩷 (Feat. I.O.I - 갑자기)",
+       "k": "자려고 누웠는데 양의지 — 밈 1분",
+       "ch": "KBOPLAYLIST",
+       "len": "0:59"
+      },
+      {
+       "id": "S5Tnj4Gwrps",
+       "t": "찍다보니찍은거 | 261212 다비치 - 거북이 / 2026 DAVICHI CONCERT",
+       "k": "다비치 콘서트 〈거북이〉 무대",
+       "ch": "찍다보니찍은거",
+       "len": "3:45"
       }
      ]
     },
@@ -1031,6 +1681,20 @@ window.OOPSTUBE = {
        "sum": "12월 11일 올라온 15분 8초 영상이에요. 올겨울은 관측 기록 가운데 가장 따뜻한 겨울이었어요. 영상은 그 이유로 '슈퍼 엘니뇨'를 먼저 꼽아요. 엘니뇨는 태평양 적도 부근의 바닷물이 평소보다 따뜻해지는 현상인데, 그중에서도 아주 강한 것을 '슈퍼 엘니뇨'라고 불러요. 바닷물이 따뜻해지면 그 위의 공기와 바람의 흐름이 달라지고, 그 영향이 우리나라를 비롯한 여러 나라의 겨울 날씨까지 흔들어 놓지요. 그런데 영상은 여기서 멈추지 않고, 이번 겨울이 이렇게 따뜻해진 데에는 지구온난화도 함께 작용했을 수 있다는 연구들을 소개해요. 즉 엘니뇨라는 '그해의 변수'와 지구온난화라는 '계속 쌓이는 변화'가 겹쳤을 수 있다는 이야기예요. 영상은 이렇게 겨울까지 바뀌고 있는 게 맞는지, 우리가 무엇을 살펴봐야 하는지 차근차근 풀어 줘요.",
        "learn": "배움 한 줄: 날씨가 이상할 때는 '이번 해의 변수'와 '계속 쌓인 변화'를 나눠서 봐요 — 엘니뇨는 해마다 오가는 변수, 지구온난화는 계속 쌓이는 변화예요.",
        "words": []
+      },
+      {
+       "id": "eBxa9ON95F8",
+       "t": "안될과학 | 유인원 조상을 덮친 전염병, 그 바이러스는 지금도 게놈 158곳에 박혀 있다",
+       "k": "인류 조상의 게놈에 남은 바이러스 흔적",
+       "ch": "안될과학 Unrealscience",
+       "len": "13:19"
+      },
+      {
+       "id": "jiiJ2emdNyo",
+       "t": "EBS 지식채널e | “천천히 답장할게요” 칼답 대신 느린 편지를 선택한 사람들",
+       "k": "느린 편지를 선택한 사람들",
+       "ch": "EBS 지식채널e",
+       "len": "4:29"
       }
      ]
     }
@@ -2447,6 +3111,20 @@ window.OOPSTUBE = {
        "k": "원더 · Part 4 Jack",
        "ch": "MrsMorrisReads",
        "len": "21:52"
+      },
+      {
+       "id": "LXBU-yIS_T8",
+       "t": "Wonder · 60–65장",
+       "k": "원더 · 잭 파트 60~65장",
+       "ch": "MrsMorrisReads",
+       "len": "18:04"
+      },
+      {
+       "id": "cquRaCLeZEM",
+       "t": "Wonder · 66–73장",
+       "k": "원더 마지막 장들 · 66~73장",
+       "ch": "MrsMorrisReads",
+       "len": "32:30"
       }
      ]
     },
@@ -2554,6 +3232,13 @@ window.OOPSTUBE = {
        "len": "7:15"
       },
       {
+       "id": "xZDe0MMFozw",
+       "t": "The Wild Robot · 43–45장",
+       "k": "와일드 로봇 43~45장",
+       "ch": "Magic Book Club",
+       "len": "10:40"
+      },
+      {
        "id": "eW2OcKaiG3Y",
        "t": "The Wild Robot · 46–47장",
        "k": "와일드 로봇 · Ch 46–47",
@@ -2573,6 +3258,13 @@ window.OOPSTUBE = {
        "k": "와일드 로봇 · Ch 51–54",
        "ch": "Magic Book Club",
        "len": "13:09"
+      },
+      {
+       "id": "fi-DkejNHwc",
+       "t": "The Wild Robot · 55–58장",
+       "k": "와일드 로봇 55~58장",
+       "ch": "Magic Book Club",
+       "len": "14:05"
       },
       {
        "id": "qMMJkyBTc6I",
@@ -2904,5 +3596,5 @@ window.OOPSTUBE = {
    ]
   }
  ],
- "total": 299
+ "total": 376
 };
