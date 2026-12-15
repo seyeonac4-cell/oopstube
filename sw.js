@@ -10,12 +10,13 @@
  *  - 같은 출처(seyeonac4-cell.github.io)의 다른 경로(/pokemon-quest/ 등)는 절대
  *    가로채지 않는다.
  */
-const CACHE_NAME = 'oopstube-shell-v1';
+const CACHE_NAME = 'oopstube-shell-v2';   /* v2: 2026-12-16 오후 1시까지 잠금(lock-1300.js) */
 
 /* 오프라인에서도 '앱이 열리게' 하는 최소 껍데기 — 전부 상대경로(sw.js 위치 기준) */
 const SHELL_FILES = [
   './',
   './index.html',
+  './lock-1300.js',
   './oopstube-data.js',
   './pwa-install.js',
   './manifest.json',
@@ -48,6 +49,19 @@ self.addEventListener('activate', function (event) {
         if (n !== CACHE_NAME && n.indexOf('oopstube-shell-') === 0) return caches.delete(n);
       }));
     }).then(function () { return self.clients.claim(); })
+      .then(function () {
+        /* 🔒 잠금(lock-1300.js) 배포 직후: 이미 열어 둔 화면은 한 번 새로 고쳐
+           옛 캐시(잠금 없는 화면)로 계속 보는 일을 막는다 */
+        return self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+          list.forEach(function (c) {
+            try {
+              if (new URL(c.url).pathname.indexOf(BASE) === 0 && c.navigate) {
+                c.navigate(c.url).catch(function () { });
+              }
+            } catch (e) { }
+          });
+        });
+      })
   );
 });
 
