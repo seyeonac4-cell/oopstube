@@ -551,6 +551,7 @@ body.fs-lock{overflow:hidden}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="./oopstube-data.js?v=1"></script>
+<script src="./activity-log.js"></script>
 <script>
 (function(){
   'use strict';
@@ -1072,7 +1073,7 @@ body.fs-lock{overflow:hidden}
     openVideo(nxt, curList);
   }
 
-  /* 재생 시간 재기 (20분 쉬자) */
+  /* 재생 시간 재기 (20분 쉬자) + 📊 2026-12-17 시청 기록(Firebase activityLog) */
   function startTick(){
     stopTick();
     tickTimer = setInterval(function(){
@@ -1080,6 +1081,12 @@ body.fs-lock{overflow:hidden}
         store.secs = (store.secs || 0) + 1;
         if(store.secs % 15 === 0){ save(); paintUse(); }
         if(store.secs === 1200 && !restShown()){ showRest(); }
+        /* 시청 기록 — 실패해도 재생에 아무 영향 없음 */
+        try{
+          if(vidNow && window.ActivityLog){
+            ActivityLog.logVideo('oopstube', vidNow.id, vidNow.t, vidNow.ch || vidNow._fs || '', ActivityLog.getKid('unknown'), 1);
+          }
+        }catch(e){}
       }
     }, 1000);
   }
