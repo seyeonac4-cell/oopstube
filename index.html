@@ -624,6 +624,8 @@ body.fs-lock{overflow:hidden}
 
 <script src="./oopstube-data.js?v=1"></script>
 <script src="./activity-log.js"></script>
+<!-- 🚨 2026-12-19 웁스튜브 일일 20분 제한 + 매일국어·중등 수학 보너스 (idol·oopstube 공용) -->
+<script src="./oops-limit.js?v=1"></script>
 <script>
 (function(){
   'use strict';
@@ -894,6 +896,7 @@ body.fs-lock{overflow:hidden}
   }
 
   function paintUse(){
+    if(window.OopsLimit) return;   /* 2026-12-19: 상단 '오늘 남은 시간' 알약은 oops-limit.js 가 쓴다 */
     var m = Math.floor((store.secs || 0) / 60);
     $('usePill').textContent = '⏰ ' + m + '분';
   }
@@ -1227,11 +1230,11 @@ body.fs-lock{overflow:hidden}
       if(vState === 1){
         store.secs = (store.secs || 0) + 1;
         if(store.secs % 15 === 0){ save(); paintUse(); }
-        if(store.secs === 1200 && !restShown()){ showRest(); }
+        if(!window.OopsLimit && store.secs === 1200 && !restShown()){ showRest(); }   /* 2026-12-19: 20분 제한은 oops-limit.js 가 맡는다 */
         /* 시청 기록 — 실패해도 재생에 아무 영향 없음 */
         try{
           if(vidNow && window.ActivityLog){
-            ActivityLog.logVideo('oopstube', vidNow.id, vidNow.t, vidNow.ch || vidNow._fs || '', ActivityLog.getKid('unknown'), 1);
+            ActivityLog.logVideo('oopstube', vidNow.id, vidNow.t, vidNow.ch || vidNow._fs || '', ActivityLog.getKid('yunjin'), 1);
           }
         }catch(e){}
       }
